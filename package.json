@@ -1,0 +1,20 @@
+{
+  "name": "purrmeme-packs",
+  "version": "1.9.0",
+  "private": false,
+  "type": "module",
+  "description": "Lightweight multi-pack WebP sticker repository (Schema v2) for PurrMeme",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gary675221-debug/purrmeme-packs.git"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-manifest.mjs --write",
+    "check": "node scripts/sync-manifest.mjs --check",
+    "optimize": "node scripts/optimize-images.mjs"
+  }
+}
