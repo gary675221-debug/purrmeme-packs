@@ -1,0 +1,2852 @@
+{
+  "schemaVersion": 2,
+  "version": "1.9.0",
+  "packs": [
+    {
+      "id": "starry-catgirl",
+      "name": "星空猫娘",
+      "description": "蓝紫粉发异色瞳 Q 版星空猫娘日常表情包（9 张，400px WebP 轻量化）"
+    },
+    {
+      "id": "starry-daily",
+      "name": "星空猫娘·日常",
+      "description": "蓝紫发异色瞳 Q 版星空猫娘日常贴纸（27 张，400px 透明底高清 WebP）"
+    },
+    {
+      "id": "starry-work",
+      "name": "星空猫娘·摸鱼职场",
+      "description": "星空猫娘职场打工人与网聊梗贴纸（12 张，400px 透明底高清 WebP）"
+    },
+    {
+      "id": "starry-hanfu",
+      "name": "星空猫娘·古风汉服",
+      "description": "紫金古风汉服星空猫娘暖心日常贴纸（24 张，400px 透明底高清 WebP）"
+    },
+    {
+      "id": "gemini-chibi",
+      "name": "双子星娘·Q版",
+      "description": "猫耳双子星娘（Gemini 娘）Q 版无字贴纸（25 张，400px WebP，来源：gemini-chibi / sch246，角色设定参考 ZipZipPipe，CC-BY-NC-SA-4.0）"
+    },
+    {
+      "id": "hajimi-meme",
+      "name": "哈基米·贴纸",
+      "description": "蓝紫猫耳、粉金异瞳 Q 版哈基米无字透明贴纸（48 张，320px 透明底 WebP，来源：github.com/Oberitx/hajimi-meme，MIT）"
+    }
+  ],
+  "emojis": [
+    {
+      "id": "shock",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/shock.webp",
+      "caption": "猫猫震惊!",
+      "mood": "极度震惊、不敢置信、吃瓜惊呆、剧情反转",
+      "tags": [
+        "震惊",
+        "吃瓜",
+        "惊呆",
+        "离谱",
+        "反转",
+        "shock"
+      ],
+      "sha256": "27a10bedd7dfc3cc770aea3f3c5dc4f63c18c0447b24a94dac33204055f65a80",
+      "sizeBytes": 34860
+    },
+    {
+      "id": "bully",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/bully.webp",
+      "caption": "欺负猫猫!",
+      "mood": "委屈巴巴、眼眶含泪、飞机耳控诉、求安慰求哄",
+      "tags": [
+        "委屈",
+        "欺负",
+        "哭哭",
+        "求安慰",
+        "撒娇",
+        "bully"
+      ],
+      "sha256": "ecd448ee63dead760d10de92243f232ad5b33e6a26d3d870d8a13cdb5ff95d5e",
+      "sizeBytes": 29802
+    },
+    {
+      "id": "tietie",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/tietie.webp",
+      "caption": "贴贴!",
+      "mood": "亲昵喜爱、开心感谢、温柔撒娇、贴近拥抱",
+      "tags": [
+        "贴贴",
+        "喜欢",
+        "爱你",
+        "感谢",
+        "开心",
+        "撒娇",
+        "tietie"
+      ],
+      "sha256": "66fa5569af5e02a9b24ee56dbfb0551e2e2dc1b45aad9c7be5b93b49d135f323",
+      "sizeBytes": 32332
+    },
+    {
+      "id": "pat",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/pat.webp",
+      "caption": "要摸摸!",
+      "mood": "星星眼期待、求顺毛、求夸奖、撒娇求宠爱",
+      "tags": [
+        "摸摸",
+        "顺毛",
+        "求夸",
+        "期待",
+        "撒娇",
+        "pat"
+      ],
+      "sha256": "750b01796747a566ddafe6352ebe27e1604c8128efcc172eed5fae879cba9ae7",
+      "sizeBytes": 32996
+    },
+    {
+      "id": "fierce",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/fierce.webp",
+      "caption": "哈——!! 超凶!",
+      "mood": "奶凶炸毛、哈气威慑、假装生气、护食傲娇",
+      "tags": [
+        "超凶",
+        "哈气",
+        "炸毛",
+        "生气",
+        "奶凶",
+        "fierce"
+      ],
+      "sha256": "c5ce2ce84997d05d707eee84603646390f7cab838598ff68ce1b293be32d08bd",
+      "sizeBytes": 34606
+    },
+    {
+      "id": "fish",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/fish.webp",
+      "caption": "交出小鱼干!",
+      "mood": "理直气壮讨零食、打劫式撒娇、要奖励要投喂",
+      "tags": [
+        "小鱼干",
+        "奖励",
+        "投喂",
+        "零食",
+        "打劫",
+        "fish"
+      ],
+      "sha256": "86d2b8a0e9e40c5aa2f12cf47ca1b4be1ec73072030f06d3718db7fd98a5c8ad",
+      "sizeBytes": 33034
+    },
+    {
+      "id": "proud",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/proud.webp",
+      "caption": "得意~ 100%聪明",
+      "mood": "洋洋得意、自信自夸、难题解决、小骄傲庆祝",
+      "tags": [
+        "得意",
+        "聪明",
+        "厉害",
+        "骄傲",
+        "搞定",
+        "庆祝",
+        "proud"
+      ],
+      "sha256": "e61fc91759641c65e71915f2a028a1103596a82fac33109df93f9f0a362b528b",
+      "sizeBytes": 31158
+    },
+    {
+      "id": "peek",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/peek.webp",
+      "caption": "暗中观察",
+      "mood": "暗中吃瓜、静静围观、好奇打探、潜水窥屏",
+      "tags": [
+        "暗中观察",
+        "围观",
+        "偷看",
+        "好奇",
+        "潜水",
+        "peek"
+      ],
+      "sha256": "a38f13186d4f9a73daa0cff26b8d4722ec9221d541527fecb5c7ff537e52b4cf",
+      "sizeBytes": 23788
+    },
+    {
+      "id": "rebound",
+      "pack": "starry-catgirl",
+      "file": "packs/starry-catgirl/rebound.webp",
+      "caption": "啪! 反弹! 你才是笨蛋!",
+      "mood": "傲娇反击、脸红回怼、互怼反弹、斗图反杀",
+      "tags": [
+        "反弹",
+        "笨蛋",
+        "回怼",
+        "反击",
+        "傲娇",
+        "斗图",
+        "rebound"
+      ],
+      "sha256": "4627a73613b1e83efec3a992edd0715237b7f86e22815aac575b4e1bbc0133ca",
+      "sizeBytes": 34806
+    },
+    {
+      "id": "gc-aojiao",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/aojiao.webp",
+      "caption": "傲娇哼",
+      "mood": "双子星娘双手抱胸别过头傲娇鼓嘴，哼一声；被夸了不好意思嘴硬傲娇时 假装生气不理对方时",
+      "tags": [
+        "傲娇",
+        "哼",
+        "抱胸",
+        "不理你",
+        "才不是",
+        "别扭",
+        "嘴硬",
+        "气鼓鼓",
+        "angry",
+        "aojiao",
+        "双子星娘"
+      ],
+      "sha256": "1ebb0b8edb24d3f3271c7f312cfb5a4c351c2c1cfd0d59d4113f164eb0b24631",
+      "sizeBytes": 39136
+    },
+    {
+      "id": "gc-baobao",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/baobao.webp",
+      "caption": "求抱抱",
+      "mood": "双子星娘张开双手求抱抱，温柔安慰贴贴；温柔安慰对方给个抱抱时 想贴贴撒娇求抱抱时",
+      "tags": [
+        "抱抱",
+        "安慰",
+        "贴贴",
+        "摸头",
+        "暖心",
+        "开心",
+        "猫耳",
+        "happy",
+        "baobao",
+        "双子星娘"
+      ],
+      "sha256": "7720c6024034414c93f822da29a4de6aadb7b371decc97092de26c7eabc3ee52",
+      "sizeBytes": 38520
+    },
+    {
+      "id": "gc-bixin",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/bixin.webp",
+      "caption": "比心",
+      "mood": "双子星娘双手胸前比大爱心，小虎牙开心甜笑；表达喜欢感谢和暖心回应时 心情超好给对方比心时",
+      "tags": [
+        "比心",
+        "爱心",
+        "喜欢",
+        "爱了",
+        "感谢",
+        "暖心",
+        "贴贴",
+        "开心",
+        "happy",
+        "bixin",
+        "双子星娘"
+      ],
+      "sha256": "b1ff77b4bd75f70e60150d0ad2bec516476004553f04b4f54c9ba7da0e11be54",
+      "sizeBytes": 41196
+    },
+    {
+      "id": "gc-biye",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/biye.webp",
+      "caption": "好耶比耶",
+      "mood": "双子星娘眨眼比耶，小虎牙超开心好耶；事情顺利完成庆祝好耶时 开心胜利比耶夸夸时",
+      "tags": [
+        "开心",
+        "好耶",
+        "比耶",
+        "胜利",
+        "庆祝",
+        "棒",
+        "夸夸",
+        "眨眼",
+        "happy",
+        "biye",
+        "双子星娘"
+      ],
+      "sha256": "0035fbfdd27f3bf2891ed7ce43c4fca69aa68af4f437bcc58e36a84ed4759fe6",
+      "sizeBytes": 39102
+    },
+    {
+      "id": "gc-chigua",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/chigua.webp",
+      "caption": "吃瓜喝奶茶",
+      "mood": "双子星娘双手捧着星空珍珠奶茶嘬吸管，津津有味看戏吃瓜；淡定围观看戏吃瓜时 摸鱼喝奶茶放松闲聊时",
+      "tags": [
+        "吃瓜",
+        "喝奶茶",
+        "珍珠奶茶",
+        "看戏",
+        "摸鱼",
+        "淡定",
+        "围观",
+        "日常",
+        "daily",
+        "chigua",
+        "双子星娘"
+      ],
+      "sha256": "d2219ddd115ba6a6bb8078fe293f3723df016113654b4eff32c0a7f32054cb17",
+      "sizeBytes": 42630
+    },
+    {
+      "id": "gc-chuochuo",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/chuochuo.webp",
+      "caption": "对戳手指",
+      "mood": "双子星娘脸红低眉，双手食指对戳扭捏不好意思；不好意思开口扭捏拜托时 害羞犹豫小声求求对方时",
+      "tags": [
+        "对戳",
+        "指尖",
+        "扭捏",
+        "不好意思",
+        "害羞",
+        "拜托",
+        "求求了",
+        "犹豫",
+        "shy",
+        "chuochuo",
+        "双子星娘"
+      ],
+      "sha256": "73e1bc190b61d013cbffa5c5d62f08f8483656cdaaa5e4be14d1ccb3b4233548",
+      "sizeBytes": 37606
+    },
+    {
+      "id": "gc-damei",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/damei.webp",
+      "caption": "达咩拒绝",
+      "mood": "双子星娘双手比叉，鼓嘴达咩拒绝；明确拒绝不合理要求时 表示达咩不可以时",
+      "tags": [
+        "拒绝",
+        "达咩",
+        "不要",
+        "不行",
+        "叉",
+        "反对",
+        "嫌弃",
+        "angry",
+        "damei",
+        "双子星娘"
+      ],
+      "sha256": "1927616ebe452fcf8d636d688ea3e4ac2ecc4bc8859ebb0f6e788df6011bfc56",
+      "sizeBytes": 37696
+    },
+    {
+      "id": "gc-dianzan",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/dianzan.webp",
+      "caption": "元气点赞",
+      "mood": "双子星娘竖起大拇指元气点赞，闪闪发光夸夸；夸对方厉害表示认可时 爽快回应收到OK没问题时",
+      "tags": [
+        "点赞",
+        "大拇指",
+        "厉害",
+        "牛",
+        "棒",
+        "夸夸",
+        "收到",
+        "好的",
+        "OK",
+        "赞",
+        "happy",
+        "dianzan",
+        "双子星娘"
+      ],
+      "sha256": "19b2c3f8ec430ce25bd3b8fc1fddb6bd23ba3b0323894d3144e72489a432de0c",
+      "sizeBytes": 42090
+    },
+    {
+      "id": "gc-ding",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/ding.webp",
+      "caption": "盯——",
+      "mood": "双子星娘双爪趴边探头，半眯怀疑眼紧紧盯住你；怀疑对方话里有假审视时 暗中观察警惕盯着看时",
+      "tags": [
+        "盯",
+        "怀疑",
+        "审视",
+        "真的吗",
+        "就这",
+        "眯眼",
+        "观察",
+        "警惕",
+        "探头",
+        "confused",
+        "ding",
+        "双子星娘"
+      ],
+      "sha256": "1cfb3675c68341998e1f5f0b0dd88a12ad9a458040c01f46775c3a783a84ca3e",
+      "sizeBytes": 31878
+    },
+    {
+      "id": "gc-duixian",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/duixian.webp",
+      "caption": "激情对线",
+      "mood": "双子星娘皱眉张嘴猛拍笔记本键盘，激情网络对线；热烈辩论或吐槽反驳时 疯狂敲键盘据理力争时",
+      "tags": [
+        "对线",
+        "网络对线",
+        "键盘侠",
+        "吵架",
+        "反驳",
+        "怒敲键盘",
+        "生气",
+        "喷人",
+        "辩论",
+        "angry",
+        "duixian",
+        "双子星娘"
+      ],
+      "sha256": "277e1edaef7fd649cbe5e965fdcc14082f3315789bd14e71d80af23641d862f4",
+      "sizeBytes": 35320
+    },
+    {
+      "id": "gc-haixiu",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/haixiu.webp",
+      "caption": "捂脸害羞",
+      "mood": "双子星娘双手捂脸冒蒸汽，脸红害羞偷看；被夸得脸红冒蒸汽害羞时 不好意思捂脸偷看时",
+      "tags": [
+        "害羞",
+        "脸红",
+        "捂脸",
+        "偷看",
+        "蒸汽",
+        "心动",
+        "羞涩",
+        "shy",
+        "haixiu",
+        "双子星娘"
+      ],
+      "sha256": "842cc69d91f8fe0debd4a44d6f2223f7e23aa78757365cbed7c699e911fb5cf4",
+      "sizeBytes": 36642
+    },
+    {
+      "id": "gc-linghun",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/linghun.webp",
+      "caption": "灵魂出窍",
+      "mood": "双子星娘瘫软趴平流口水，头顶飘出四角星小幽灵灵魂出窍；累瘫燃尽彻底没电摆烂时 干完活下班瘫软放空时",
+      "tags": [
+        "灵魂出窍",
+        "燃尽",
+        "累瘫",
+        "摆烂",
+        "寄了",
+        "没电",
+        "困",
+        "趴平",
+        "下班",
+        "sad",
+        "linghun",
+        "双子星娘"
+      ],
+      "sha256": "01ebe739be31273278e538e7cd9421308505d5bdbc53ec40e978bbbc545363b9",
+      "sizeBytes": 28690
+    },
+    {
+      "id": "gc-mazi",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/mazi.webp",
+      "caption": "疯狂码字",
+      "mood": "双子星娘眼冒星光双手残影狂敲笔记本，文思泉涌疯狂码字；文思泉涌赶稿写代码时 专注加班搬砖高强度输出时",
+      "tags": [
+        "敲键盘",
+        "码字",
+        "文思泉涌",
+        "写小说",
+        "写文章",
+        "赶稿",
+        "灵感",
+        "创作",
+        "写代码",
+        "赶工",
+        "加班",
+        "搬砖",
+        "专注",
+        "工作",
+        "日常",
+        "daily",
+        "mazi",
+        "双子星娘"
+      ],
+      "sha256": "951ea14215a4fe4b5eb0ae94baa44ec6fcd538064b4406f9600934da6f2a51c7",
+      "sizeBytes": 37336
+    },
+    {
+      "id": "gc-motou",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/motou.webp",
+      "caption": "享受摸头",
+      "mood": "双子星娘压低猫耳眯眼微笑，享受温柔摸头杀；乖巧撒娇享受摸头夸奖时 开心蹭蹭回应温柔安抚时",
+      "tags": [
+        "摸头",
+        "摸摸头",
+        "乖巧",
+        "撒娇",
+        "蹭蹭",
+        "享受",
+        "害羞",
+        "开心",
+        "贴贴",
+        "shy",
+        "motou",
+        "双子星娘"
+      ],
+      "sha256": "24e7db6bda25fcbf3c28a4da6e66f3215bb32dc63cf630ab4d3bff9293ea828c",
+      "sizeBytes": 38304
+    },
+    {
+      "id": "gc-qiurao",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/qiurao.webp",
+      "caption": "合十求饶",
+      "mood": "双子星娘猫耳塌下泪眼汪汪，双手合十求饶道歉；做错事诚恳道歉求原谅时 合十拜托对方放过自己时",
+      "tags": [
+        "求饶",
+        "道歉",
+        "对不起",
+        "错了",
+        "求原谅",
+        "饶命",
+        "拜托",
+        "可怜",
+        "sad",
+        "qiurao",
+        "双子星娘"
+      ],
+      "sha256": "bef22cfc86603a3c8d4dd1eefeb28e3c72a4ed36be75ce0fb02f1df7ecef66ee",
+      "sizeBytes": 37824
+    },
+    {
+      "id": "gc-sikao",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/sikao.webp",
+      "caption": "灵光思考",
+      "mood": "双子星娘单手托下巴仰望思考，头顶冒出发光小灯泡；认真琢磨分析问题时 灵光一闪想到好主意时",
+      "tags": [
+        "思考",
+        "想想",
+        "琢磨",
+        "灵光一闪",
+        "主意",
+        "灯泡",
+        "分析",
+        "有想法",
+        "confused",
+        "sikao",
+        "双子星娘"
+      ],
+      "sha256": "8a469240485e2926ce7a4fb592c19d8af097710c5fed70f247fe0eec40179515",
+      "sizeBytes": 36814
+    },
+    {
+      "id": "gc-wanan",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/wanan.webp",
+      "caption": "晚安好梦",
+      "mood": "双子星娘抱星星枕头半眯眼，困困晚安；困了准备睡觉道晚安时 聊完天互相道别休息时",
+      "tags": [
+        "晚安",
+        "睡觉",
+        "困",
+        "抱枕",
+        "休息",
+        "摸鱼",
+        "躺平",
+        "日常",
+        "daily",
+        "wanan",
+        "双子星娘"
+      ],
+      "sha256": "0f3b079e690d7d3ebdab47f992f7a629a25f1e8c652868796c0baf93db752c3c",
+      "sizeBytes": 33358
+    },
+    {
+      "id": "gc-weiqu",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/weiqu.webp",
+      "caption": "委屈巴巴",
+      "mood": "双子星娘泪汪汪攥袖口，委屈求安慰；受委屈难过求抱抱安慰时 可怜巴巴卖惨撒娇时",
+      "tags": [
+        "委屈",
+        "难过",
+        "哭",
+        "泪汪汪",
+        "可怜",
+        "求抱抱",
+        "心疼",
+        "sad",
+        "weiqu",
+        "双子星娘"
+      ],
+      "sha256": "fd9863d37062e855cbe79cef1beaf3938ca0308988576acdac8f3572559995a1",
+      "sizeBytes": 37710
+    },
+    {
+      "id": "gc-wenhao",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/wenhao.webp",
+      "caption": "满头问号",
+      "mood": "双子星娘歪头点脸蛋，满头彩色问号；没看懂对方意思一脸疑惑时 遇到迷惑发言打出问号时",
+      "tags": [
+        "问号",
+        "困惑",
+        "疑惑",
+        "歪头",
+        "思考",
+        "不懂",
+        "啊这",
+        "confused",
+        "wenhao",
+        "双子星娘"
+      ],
+      "sha256": "9270e2c1eeb6a2ed5454c339a52b1d2f39af0f1b4caa36c2bb1292f45d7ea05a",
+      "sizeBytes": 36686
+    },
+    {
+      "id": "gc-wuyu",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/wuyu.webp",
+      "caption": "黑线无语",
+      "mood": "双子星娘满头黑线挂汗滴，死鱼眼无语；对离谱情况满头黑线无语时 无奈叹气汗颜吐槽时",
+      "tags": [
+        "无语",
+        "汗颜",
+        "死鱼眼",
+        "黑线",
+        "崩溃",
+        "累",
+        "叹气",
+        "sad",
+        "wuyu",
+        "双子星娘"
+      ],
+      "sha256": "517fb02f7977f8f9b58bcb42c5de5edf3feb1faca9eaec283e343b40463e72fe",
+      "sizeBytes": 34778
+    },
+    {
+      "id": "gc-xingxingyan",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/xingxingyan.webp",
+      "caption": "星星眼期待",
+      "mood": "双子星娘双手托腮四角星眼，超期待心动；超级期待心动崇拜时 看到喜欢的东西两眼放光时",
+      "tags": [
+        "星星眼",
+        "期待",
+        "心动",
+        "喜欢",
+        "崇拜",
+        "托腮",
+        "花痴",
+        "贴贴",
+        "shy",
+        "xingxingyan",
+        "双子星娘"
+      ],
+      "sha256": "813c3ce70f01ebd2dac0f31e84a5e3a3c8bcb46539840707acd17099d5155739",
+      "sizeBytes": 37530
+    },
+    {
+      "id": "gc-zaoan",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/zaoan.webp",
+      "caption": "早安元气",
+      "mood": "双子星娘高举小手元气挥手打招呼，旁边挂着笑脸小太阳；早上打招呼道早安时 精神满满开始新一天时",
+      "tags": [
+        "早安",
+        "早上好",
+        "你好",
+        "嗨",
+        "打招呼",
+        "来了",
+        "元气",
+        "挥手",
+        "上班",
+        "日常",
+        "daily",
+        "zaoan",
+        "双子星娘"
+      ],
+      "sha256": "a26a59e870c01e4c3ec5bff2e250fce471fb1ae5f152130cfba0fabfa99d298a",
+      "sizeBytes": 40502
+    },
+    {
+      "id": "gc-zhamiao",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/zhamiao.webp",
+      "caption": "气鼓鼓炸毛",
+      "mood": "双子星娘鼓嘴握拳炸毛，气鼓鼓生闷气；被惹毛气鼓鼓生闷气时 抗议表达不满时",
+      "tags": [
+        "生气",
+        "气鼓鼓",
+        "炸毛",
+        "愤怒",
+        "哼",
+        "讨厌",
+        "拳头",
+        "angry",
+        "zhamiao",
+        "双子星娘"
+      ],
+      "sha256": "e8124d6c983461123b465b7d443a362fe50ef2dd92d834f41ff65af81c82ccdd",
+      "sizeBytes": 38556
+    },
+    {
+      "id": "gc-zhenjing",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/zhenjing.webp",
+      "caption": "大受震惊",
+      "mood": "双子星娘瞪大眼睛举双手，震惊吓一跳；听到离谱消息吓一跳时 非常吃惊不敢相信时",
+      "tags": [
+        "震惊",
+        "惊讶",
+        "吓一跳",
+        "吃惊",
+        "惊呼",
+        "离谱",
+        "confused",
+        "zhenjing",
+        "双子星娘"
+      ],
+      "sha256": "62aab533ef0eaecf1c4f33ea3a1124c116bd94fbee562dfbd03300a91351ac8d",
+      "sizeBytes": 39962
+    },
+    {
+      "id": "gc-zhuakuang",
+      "pack": "gemini-chibi",
+      "file": "packs/gemini-chibi/zhuakuang.webp",
+      "caption": "抱头抓狂",
+      "mood": "双子星娘双手抱头蚊香眼炸毛大喊，彻底抓狂；遇到离谱问题崩溃抓狂时 实在受不了大喊救命时",
+      "tags": [
+        "抓狂",
+        "崩溃",
+        "急了",
+        "抱头",
+        "蚊香眼",
+        "发疯",
+        "受不了",
+        "救命",
+        "angry",
+        "zhuakuang",
+        "双子星娘"
+      ],
+      "sha256": "71ee69a9862d2e03a713bcc8935f64b845761fd5fee7f8a1605e3d6926ae1798",
+      "sizeBytes": 42348
+    },
+    {
+      "id": "sd-haoye",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/haoye.webp",
+      "caption": "好耶",
+      "mood": "开心比心、元气好耶、庆祝赞美",
+      "tags": [
+        "好耶",
+        "比心",
+        "开心",
+        "庆祝",
+        "haoye"
+      ],
+      "sha256": "1ed57a0e416ec3c825307d418c90ac846d66a39c1c3ce7ba1bb650211ca525c4",
+      "sizeBytes": 28838
+    },
+    {
+      "id": "sd-haixiu",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/haixiu.webp",
+      "caption": "害羞",
+      "mood": "捂脸害羞、脸红不好意思、羞涩",
+      "tags": [
+        "害羞",
+        "脸红",
+        "捂脸",
+        "羞涩",
+        "haixiu"
+      ],
+      "sha256": "9b04097ae936be7c90464b7fc8d7b6d40b2d0d654043029d5218ffba7a7a5d72",
+      "sizeBytes": 27548
+    },
+    {
+      "id": "sd-shengqi",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/shengqi.webp",
+      "caption": "生气",
+      "mood": "炸毛生气、瞪眼鼓嘴、护食不满",
+      "tags": [
+        "生气",
+        "炸毛",
+        "不满",
+        "愤怒",
+        "shengqi"
+      ],
+      "sha256": "a8c9ae04ea7590fe54a3d8799b1851d96554d7d20dc6bbc63f24737dd5c8532b",
+      "sizeBytes": 29030
+    },
+    {
+      "id": "sd-weiqu",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/weiqu.webp",
+      "caption": "委屈",
+      "mood": "泪眼汪汪、拿手帕委屈擦泪、求安慰",
+      "tags": [
+        "委屈",
+        "难过",
+        "哭",
+        "求安慰",
+        "weiqu"
+      ],
+      "sha256": "bd65db402040df57eb7c1a58621db7c785e324df683721382457c54e3cc5e4cc",
+      "sizeBytes": 27478
+    },
+    {
+      "id": "sd-ah",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/ah.webp",
+      "caption": "啊?",
+      "mood": "呆住发懵、啊？疑惑不敢信",
+      "tags": [
+        "啊",
+        "发懵",
+        "震惊",
+        "愣住",
+        "ah"
+      ],
+      "sha256": "dcb96c20798836557e959341aed17cc17169236633482862297e3c851aac87c4",
+      "sizeBytes": 26492
+    },
+    {
+      "id": "sd-kunle",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/kunle.webp",
+      "caption": "困了",
+      "mood": "打哈欠犯困、没精神想睡觉",
+      "tags": [
+        "困了",
+        "睡觉",
+        "打哈欠",
+        "晚安",
+        "kunle"
+      ],
+      "sha256": "9d94f78253cc89bacbcba687783cb95fd1b7fc69309a68dbc0302b5070210a0d",
+      "sizeBytes": 26694
+    },
+    {
+      "id": "sd-jiayou",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/jiayou.webp",
+      "caption": "加油",
+      "mood": "双手握拳元气加油、打气鼓励",
+      "tags": [
+        "加油",
+        "鼓励",
+        "打气",
+        "元气",
+        "jiayou"
+      ],
+      "sha256": "53f02bf4f4e3ce55997492cf66a9bceb294c53b2cd115a8577ba59ecd5a28953",
+      "sizeBytes": 29396
+    },
+    {
+      "id": "sd-ganga",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/ganga.webp",
+      "caption": "尴尬",
+      "mood": "干笑流汗、尴尬社死、不好意思",
+      "tags": [
+        "尴尬",
+        "流汗",
+        "社死",
+        "苦笑",
+        "ganga"
+      ],
+      "sha256": "49dadc02224932f63a230981e08feb42f9d4ee443192cd495ae0bff7f7d9bbea",
+      "sizeBytes": 27604
+    },
+    {
+      "id": "sd-xihuan",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/xihuan.webp",
+      "caption": "喜欢",
+      "mood": "眼冒爱心、花痴喜欢、心动贴贴",
+      "tags": [
+        "喜欢",
+        "爱心",
+        "花痴",
+        "心动",
+        "xihuan"
+      ],
+      "sha256": "fce5add7ff38a7bb078a2698fedfc2b746e7d81af52b8278af086357d872266f",
+      "sizeBytes": 27680
+    },
+    {
+      "id": "sd-biekanwo",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/biekanwo.webp",
+      "caption": "别看我",
+      "mood": "脸红低头、害羞别看我、扭捏",
+      "tags": [
+        "别看我",
+        "害羞",
+        "脸红",
+        "扭捏",
+        "biekanwo"
+      ],
+      "sha256": "bc01bca737b7f9f7b1af35a6018a9d290b789effade0509ab810193ccfc6cb6f",
+      "sizeBytes": 26816
+    },
+    {
+      "id": "sd-deyi",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/deyi.webp",
+      "caption": "得意",
+      "mood": "叉腰自信、得意洋洋、小骄傲",
+      "tags": [
+        "得意",
+        "骄傲",
+        "自信",
+        "哼哼",
+        "deyi"
+      ],
+      "sha256": "1f255bbcfae58076b618336b0b54707866db35f2d2b457c3f79973a21ec76c87",
+      "sizeBytes": 29134
+    },
+    {
+      "id": "sd-wuwu",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/wuwu.webp",
+      "caption": "呜呜",
+      "mood": "大哭流泪、呜呜崩溃求哄",
+      "tags": [
+        "呜呜",
+        "大哭",
+        "委屈",
+        "求哄",
+        "wuwu"
+      ],
+      "sha256": "3e712fa0fe27ae788496072749b202b6cb886658bd492c96c5bfc65dfc744681",
+      "sizeBytes": 26572
+    },
+    {
+      "id": "sd-yihuo",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/yihuo.webp",
+      "caption": "疑惑",
+      "mood": "歪头问号、疑惑不解、满头问号",
+      "tags": [
+        "疑惑",
+        "问号",
+        "不懂",
+        "歪头",
+        "yihuo"
+      ],
+      "sha256": "f5ed9b81424999bbf0dc7164a93b4fffa6a6d3b9e3fc59841747993e79aec70d",
+      "sizeBytes": 28164
+    },
+    {
+      "id": "sd-haixin",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/haixin.webp",
+      "caption": "嗨心挥手",
+      "mood": "元气挥手、嗨心打招呼、开心欢迎",
+      "tags": [
+        "挥手",
+        "打招呼",
+        "开心",
+        "你好",
+        "haixin"
+      ],
+      "sha256": "82b285e768d3b72cddfc95a6968ec53684d1590cc219c519a45b283af0b976f1",
+      "sizeBytes": 29982
+    },
+    {
+      "id": "sd-buxingle",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/buxingle.webp",
+      "caption": "不行了",
+      "mood": "瘫倒趴平、燃尽不行了、累瘫摆烂",
+      "tags": [
+        "不行了",
+        "累瘫",
+        "摆烂",
+        "燃尽",
+        "buxingle"
+      ],
+      "sha256": "60dbeae16edaef0868b100249e9fcea46a0edbef10dafdbbec56a64634c00a10",
+      "sizeBytes": 27284
+    },
+    {
+      "id": "sd-baituola",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/baituola.webp",
+      "caption": "拜托啦",
+      "mood": "双手合十、星星眼恳求、拜托啦",
+      "tags": [
+        "拜托",
+        "求求",
+        "星星眼",
+        "撒娇",
+        "baituola"
+      ],
+      "sha256": "e09d1767f75c49394031a3f7aa76342683e2bcc0f88bc7d6db9deaacc377dc3b",
+      "sizeBytes": 27958
+    },
+    {
+      "id": "sd-kaixin",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/kaixin.webp",
+      "caption": "开心!",
+      "mood": "张开双爪、笑眯眯超开心、元气欢呼",
+      "tags": [
+        "开心",
+        "快乐",
+        "欢呼",
+        "好耶",
+        "kaixin"
+      ],
+      "sha256": "49456f61f4fdc1cefc7745e90b994d059a655d9b6ec133fc10ef0444b9e7a1fd",
+      "sizeBytes": 40728
+    },
+    {
+      "id": "sd-miao",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/miao.webp",
+      "caption": "喵?",
+      "mood": "歪头点下巴、彩色大问号、喵？疑惑",
+      "tags": [
+        "喵",
+        "问号",
+        "疑惑",
+        "卖萌",
+        "miao"
+      ],
+      "sha256": "622f49c919db9beb9a2caf7826456102cfa234b3186f6d88dd10274867af0282",
+      "sizeBytes": 38416
+    },
+    {
+      "id": "sd-chaobang",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/chaobang.webp",
+      "caption": "超棒!",
+      "mood": "竖大拇指、元气点赞、夸奖超棒",
+      "tags": [
+        "超棒",
+        "点赞",
+        "夸夸",
+        "厉害",
+        "chaobang"
+      ],
+      "sha256": "84af45da27f3acc1ee682973666f1a3f3ccb7d64c85c6e57b67a4edc0618b4df",
+      "sizeBytes": 38170
+    },
+    {
+      "id": "sd-baituo2",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/baituo2.webp",
+      "caption": "拜托啦~",
+      "mood": "双手合十冒爱心、尾巴摇摆撒娇拜托",
+      "tags": [
+        "拜托",
+        "求求",
+        "撒娇",
+        "爱心",
+        "baituo2"
+      ],
+      "sha256": "0059b50d8aa190df22a4417f49c68e3be1a93f7f1f731b1ffbbb781e90a88190",
+      "sizeBytes": 42368
+    },
+    {
+      "id": "sd-wuwu2",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/wuwu2.webp",
+      "caption": "呜呜...",
+      "mood": "垂耳飞机耳、擦泪呜呜委屈哭哭",
+      "tags": [
+        "呜呜",
+        "哭",
+        "委屈",
+        "求安慰",
+        "wuwu2"
+      ],
+      "sha256": "1f5bacdf7acd21b6d2e2dc05c0275e4308feb2332ca3c40c8aa77ae76613e63e",
+      "sizeBytes": 36410
+    },
+    {
+      "id": "sd-shengqiqi",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/shengqiqi.webp",
+      "caption": "生气气!",
+      "mood": "鼓嘴叉腰冒怒气井字、奶凶生气气",
+      "tags": [
+        "生气",
+        "奶凶",
+        "气鼓鼓",
+        "哼",
+        "shengqiqi"
+      ],
+      "sha256": "5870d1b8e3302d522cf690fe1f40a523b72131908c6f8cfa8e9f4bff5c6d3fc4",
+      "sizeBytes": 37764
+    },
+    {
+      "id": "sd-zhenjing",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/zhenjing.webp",
+      "caption": "震惊",
+      "mood": "双手捧脸感叹号、尾巴竖起震惊吃惊",
+      "tags": [
+        "震惊",
+        "惊呆",
+        "不敢信",
+        "感叹号",
+        "zhenjing"
+      ],
+      "sha256": "187bfc28f8a8ec9fd580b141c6f7a6b5d6eeb2b4f727334245e4b3c74af83de5",
+      "sizeBytes": 32058
+    },
+    {
+      "id": "sd-hengheng",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/hengheng.webp",
+      "caption": "哼哼~",
+      "mood": "抱胸鼓嘴喷白气、傲娇哼哼小生气",
+      "tags": [
+        "哼哼",
+        "傲娇",
+        "生气",
+        "鼓嘴",
+        "hengheng"
+      ],
+      "sha256": "48b26a0e0346c9adfc48e0de4fa93bfb8e851256a4e7a0c8339d69cb996c5dbf",
+      "sizeBytes": 37838
+    },
+    {
+      "id": "sd-chijing",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/chijing.webp",
+      "caption": "吃惊",
+      "mood": "睁大异色瞳捧脸、吓一跳吃惊",
+      "tags": [
+        "吃惊",
+        "震惊",
+        "吓一跳",
+        "哇",
+        "chijing"
+      ],
+      "sha256": "61d71670a16de0d5db49454ddb5ed66385ab31e6075b2691c7a5937db69fc734",
+      "sizeBytes": 35982
+    },
+    {
+      "id": "sd-deyi2",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/deyi2.webp",
+      "caption": "得意",
+      "mood": "闭眼抱胸摇尾巴、优雅得意小骄傲",
+      "tags": [
+        "得意",
+        "骄傲",
+        "自信",
+        "满足",
+        "deyi2"
+      ],
+      "sha256": "56feb7609200fbae6f9a1e335a4fd6ad824869e98f424a2a99a9fa6fd38ee4e6",
+      "sizeBytes": 30044
+    },
+    {
+      "id": "sd-wananw",
+      "pack": "starry-daily",
+      "file": "packs/starry-daily/wananw.webp",
+      "caption": "晚安w",
+      "mood": "戴星空睡帽抱星星、闭眼安睡晚安",
+      "tags": [
+        "晚安",
+        "睡觉",
+        "星星",
+        "好梦",
+        "wananw"
+      ],
+      "sha256": "ae688160ffc191f8b7b97b67e432b3667ea1baaf0bf7c7d1d228bf325c5ed109",
+      "sizeBytes": 29226
+    },
+    {
+      "id": "sw-wangluo",
+      "pack": "starry-work",
+      "file": "packs/starry-work/wangluo.webp",
+      "caption": "网络连接中...",
+      "mood": "手拉网线蚊香眼、大脑掉线加载中",
+      "tags": [
+        "网络连接",
+        "卡顿",
+        "掉线",
+        "加载中",
+        "wangluo"
+      ],
+      "sha256": "b981f1718de8eac459f24dc679ffec299a5519334251243cad3dbcfda3a2ba6b",
+      "sizeBytes": 37452
+    },
+    {
+      "id": "sw-laoban",
+      "pack": "starry-work",
+      "file": "packs/starry-work/laoban.webp",
+      "caption": "老板大气!",
+      "mood": "眼冒金星金币飞舞、夸老板大气发财",
+      "tags": [
+        "老板大气",
+        "发财",
+        "夸夸",
+        "谢谢老板",
+        "laoban"
+      ],
+      "sha256": "376645a6f9a6392ecd5057229fb11e77aac6c6c132142ca9fa8a60b61f17f5c4",
+      "sizeBytes": 36346
+    },
+    {
+      "id": "sw-zhuaren",
+      "pack": "starry-work",
+      "file": "packs/starry-work/zhuaren.webp",
+      "caption": "我来抓人!",
+      "mood": "戴电竞耳机坏笑伸爪、开黑抓人来啦",
+      "tags": [
+        "抓人",
+        "开黑",
+        "游戏",
+        "耳机",
+        "zhuaren"
+      ],
+      "sha256": "24e94765c733812c381626c242dfcdb03bbeea88ec2b805f55ceb5f618b15b3e",
+      "sizeBytes": 36250
+    },
+    {
+      "id": "sw-naorongliang",
+      "pack": "starry-work",
+      "file": "packs/starry-work/naorongliang.webp",
+      "caption": "脑容量告急",
+      "mood": "头顶5%红电量抱头、脑容量告急过载",
+      "tags": [
+        "脑容量",
+        "没电",
+        "烧脑",
+        "累了",
+        "naorongliang"
+      ],
+      "sha256": "dcca7fedb9c474484bd9c48e0f4c06de69c1a1f5874c0a564a7ef8dbc9259bc1",
+      "sizeBytes": 31560
+    },
+    {
+      "id": "sw-biecuile",
+      "pack": "starry-work",
+      "file": "packs/starry-work/biecuile.webp",
+      "caption": "别催了在做了",
+      "mood": "黑眼圈狂敲冒火键盘、别催了在做了赶工",
+      "tags": [
+        "别催了",
+        "在做了",
+        "敲键盘",
+        "加班",
+        "赶工",
+        "biecuile"
+      ],
+      "sha256": "7dd21376f19c759c9cf9ce86b63232822d65e0335dc80f131312f688ee5fac09",
+      "sizeBytes": 34012
+    },
+    {
+      "id": "sw-nimeishiba",
+      "pack": "starry-work",
+      "file": "packs/starry-work/nimeishiba.webp",
+      "caption": "你没事吧?",
+      "mood": "举放大镜审视观察、灵魂发问你没事吧",
+      "tags": [
+        "你没事吧",
+        "放大镜",
+        "审视",
+        "吐槽",
+        "nimeishiba"
+      ],
+      "sha256": "0ca3ea16e72a1f1b935a03aeac02ed956707ce57f921ecf860a1a51759661e3a",
+      "sizeBytes": 32198
+    },
+    {
+      "id": "sw-anzhong",
+      "pack": "starry-work",
+      "file": "packs/starry-work/anzhong.webp",
+      "caption": "暗中观察",
+      "mood": "躲墙角探头偷看、暗中观察吃瓜",
+      "tags": [
+        "暗中观察",
+        "偷看",
+        "吃瓜",
+        "窥屏",
+        "anzhong"
+      ],
+      "sha256": "467503d5c49cb8d8d57ed2146235c0ecb448826bde89416f07e0358a23eff6b0",
+      "sizeBytes": 26826
+    },
+    {
+      "id": "sw-yidu",
+      "pack": "starry-work",
+      "file": "packs/starry-work/yidu.webp",
+      "caption": "已读,不想回",
+      "mood": "闭眼抱胸高冷无视、已读不想回摸鱼",
+      "tags": [
+        "已读不回",
+        "高冷",
+        "摸鱼",
+        "不想回",
+        "yidu"
+      ],
+      "sha256": "3bb90a019feb849847de200a74dea6a595e3621919c80a0f1c52357c1daf7e31",
+      "sizeBytes": 34626
+    },
+    {
+      "id": "sw-kankanshishui",
+      "pack": "starry-work",
+      "file": "packs/starry-work/kankanshishui.webp",
+      "caption": "我看看是谁",
+      "mood": "推墨镜酷炫审视、我看看是谁在搞事",
+      "tags": [
+        "墨镜",
+        "看看是谁",
+        "酷",
+        "盯",
+        "kankanshishui"
+      ],
+      "sha256": "d49d62e9170ebacd92dd7319fdc184a9638a79c16ad8c754e4356b5260e4d2ff",
+      "sizeBytes": 34120
+    },
+    {
+      "id": "sw-qiji",
+      "pack": "starry-work",
+      "file": "packs/starry-work/qiji.webp",
+      "caption": "等一个奇迹",
+      "mood": "双手合十流星许愿、祈祷等一个奇迹",
+      "tags": [
+        "奇迹",
+        "许愿",
+        "祈祷",
+        "锦鲤",
+        "qiji"
+      ],
+      "sha256": "0fb84065128b942e007fa62fbc7f767c16b4047606eb0e4adc6f3293dbdb14a4",
+      "sizeBytes": 35370
+    },
+    {
+      "id": "sw-heli",
+      "pack": "starry-work",
+      "file": "packs/starry-work/heli.webp",
+      "caption": "这合理吗?",
+      "mood": "愤怒举问号牌质疑、这合理吗吐槽",
+      "tags": [
+        "这合理吗",
+        "质疑",
+        "问号",
+        "离谱",
+        "heli"
+      ],
+      "sha256": "276ef1cc86aa2f9077d404c6f4f4c2305a0017ca2eec0fa26e88af964027fb1c",
+      "sizeBytes": 33426
+    },
+    {
+      "id": "sw-ganbei",
+      "pack": "starry-work",
+      "file": "packs/starry-work/ganbei.webp",
+      "caption": "为友谊干杯!",
+      "mood": "举星空饮料开心干杯、庆祝友谊万岁",
+      "tags": [
+        "干杯",
+        "友谊",
+        "庆祝",
+        "开心",
+        "ganbei"
+      ],
+      "sha256": "7a2633e25b15dea18335f5f37e00f1636a551e149473ea37f37bd94b165cb80c",
+      "sizeBytes": 36852
+    },
+    {
+      "id": "sh-zaoya",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/zaoya.webp",
+      "caption": "早呀",
+      "mood": "汉服猫娘伸懒腰迎朝阳、元气早呀打招呼",
+      "tags": [
+        "早呀",
+        "早安",
+        "打招呼",
+        "汉服",
+        "zaoya"
+      ],
+      "sha256": "a9cbfee5223dbf2ff2f896f978a953488c49f2bdf51d8ed5195c9448894e797d",
+      "sizeBytes": 36496
+    },
+    {
+      "id": "sh-shoudao",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/shoudao.webp",
+      "caption": "收到",
+      "mood": "古风猫娘盖大红印章、收到确认没问题",
+      "tags": [
+        "收到",
+        "盖章",
+        "好的",
+        "OK",
+        "shoudao"
+      ],
+      "sha256": "4bc5b153d7365001de65c9b644abc4072ee92be2f7245bd88ea51c56edb9d1ec",
+      "sizeBytes": 31844
+    },
+    {
+      "id": "sh-mashangdao",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/mashangdao.webp",
+      "caption": "马上到",
+      "mood": "脚踏祥云飞奔赶路、马上到火速赶来",
+      "tags": [
+        "马上到",
+        "在路上",
+        "赶来",
+        "来了",
+        "mashangdao"
+      ],
+      "sha256": "a571bb91ada58400f1b6adf167146c10335e3de63f6330e84611994d72bba972",
+      "sizeBytes": 35576
+    },
+    {
+      "id": "sh-xianchela",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/xianchela.webp",
+      "caption": "先撤啦",
+      "mood": "坐弯月挥手告别、先撤啦下班溜了",
+      "tags": [
+        "先撤啦",
+        "拜拜",
+        "下班",
+        "溜了",
+        "xianchela"
+      ],
+      "sha256": "9974f0fea9b7c22a3ceef8754d0534a8e79bf940909a933306d1151279042631",
+      "sizeBytes": 34972
+    },
+    {
+      "id": "sh-kaifanla",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/kaifanla.webp",
+      "caption": "开饭啦",
+      "mood": "掀开热气腾腾包子笼、开饭啦干饭开心",
+      "tags": [
+        "开饭啦",
+        "干饭",
+        "吃饭",
+        "美食",
+        "kaifanla"
+      ],
+      "sha256": "e0663980b7770c402f3c3b74374931fa692e932343794bf4db55a7665ae07bda",
+      "sizeBytes": 37958
+    },
+    {
+      "id": "sh-fenniyikou",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/fenniyikou.webp",
+      "caption": "分你一口",
+      "mood": "递冰糖葫芦眨眼分享、分你一口贴心投喂",
+      "tags": [
+        "分你一口",
+        "投喂",
+        "分享",
+        "糖葫芦",
+        "fenniyikou"
+      ],
+      "sha256": "95c318b7b4c40576d73f1da68626da3d196da96fdc75f93e0c7dcff4fd6b3982",
+      "sizeBytes": 38936
+    },
+    {
+      "id": "sh-chengsan",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/chengsan.webp",
+      "caption": "给你撑伞",
+      "mood": "雨中举紫花油纸伞、温柔给你撑伞关心",
+      "tags": [
+        "撑伞",
+        "下雨",
+        "温柔",
+        "关心",
+        "chengsan"
+      ],
+      "sha256": "d5d630cfc06de7d81c4e5f59eda1cabbc896f25b73588f541e1ed16417310113",
+      "sizeBytes": 40106
+    },
+    {
+      "id": "sh-baoyixia",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/baoyixia.webp",
+      "caption": "抱一下",
+      "mood": "张开双臂冒爱心、暖心抱一下贴贴安慰",
+      "tags": [
+        "抱一下",
+        "抱抱",
+        "贴贴",
+        "安慰",
+        "baoyixia"
+      ],
+      "sha256": "368bbe0bbe8475bfcffdde672a6da63b5fcdb0a66e25cd817f5d75d93014bc60",
+      "sizeBytes": 38304
+    },
+    {
+      "id": "sh-xiaoshengshuo",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/xiaoshengshuo.webp",
+      "caption": "小声说",
+      "mood": "侧头掩嘴悄悄话、小声说八卦秘密",
+      "tags": [
+        "小声说",
+        "悄悄话",
+        "八卦",
+        "秘密",
+        "xiaoshengshuo"
+      ],
+      "sha256": "93fb89ea15a39fc1d0a335969f3d27e52adbf71f48f6eb59edb5d7552b933298",
+      "sizeBytes": 33074
+    },
+    {
+      "id": "sh-wocuola",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/wocuola.webp",
+      "caption": "我错啦",
+      "mood": "低头垂耳土下座认错、诚恳我错啦求原谅",
+      "tags": [
+        "我错啦",
+        "道歉",
+        "认错",
+        "求原谅",
+        "wocuola"
+      ],
+      "sha256": "e87c4887c097f41746e6ac1d5a9ed4c327d10f276ad27e5e50f4e60655dd9f3d",
+      "sizeBytes": 34798
+    },
+    {
+      "id": "sh-geinijiayou",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/geinijiayou.webp",
+      "caption": "给你加油",
+      "mood": "敲红金大鼓欢呼助威、元气给你加油打气",
+      "tags": [
+        "加油",
+        "打鼓",
+        "助威",
+        "鼓励",
+        "geinijiayou"
+      ],
+      "sha256": "8fa81345a2a515c6c09914d4ae56a941fc853d65d530e287870335740db5041d",
+      "sizeBytes": 41078
+    },
+    {
+      "id": "sh-moyuzhong",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/moyuzhong.webp",
+      "caption": "摸鱼中",
+      "mood": "池塘边悠闲钓鱼、快乐摸鱼中放松",
+      "tags": [
+        "摸鱼",
+        "钓鱼",
+        "放松",
+        "日常",
+        "moyuzhong"
+      ],
+      "sha256": "4822ebd7bdb6e9af55ecfee391f31068cb14ad84588582ca38c5cf30b0c7ac31",
+      "sizeBytes": 38640
+    },
+    {
+      "id": "sh-haoye2",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/haoye2.webp",
+      "caption": "好耶~",
+      "mood": "汉服猫娘举拳大笑、开心好耶庆祝",
+      "tags": [
+        "好耶",
+        "开心",
+        "庆祝",
+        "汉服",
+        "haoye2"
+      ],
+      "sha256": "f20d822dfb4c890c3b035353c29359cb3a2da87fed5965292b2cc3902d8e7b05",
+      "sizeBytes": 41228
+    },
+    {
+      "id": "sh-guai",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/guai.webp",
+      "caption": "乖~",
+      "mood": "被大手温柔摸头笑成月牙眼、乖巧享受摸头",
+      "tags": [
+        "乖",
+        "摸头",
+        "撒娇",
+        "乖巧",
+        "guai"
+      ],
+      "sha256": "7f54b9d2d64537b0f26a7f4a3995325c4336491e72fe3590c51f9d8726b52fbd",
+      "sizeBytes": 38118
+    },
+    {
+      "id": "sh-shengqile",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/shengqile.webp",
+      "caption": "生气了!",
+      "mood": "抱胸冒怒气井字、气鼓鼓生气了哼",
+      "tags": [
+        "生气了",
+        "气鼓鼓",
+        "奶凶",
+        "哼",
+        "shengqile"
+      ],
+      "sha256": "5c4c71615c362c6c972584fbbe2162e2c1e44f97f74a5e78a1790066ceb2de87",
+      "sizeBytes": 41844
+    },
+    {
+      "id": "sh-jingya",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/jingya.webp",
+      "caption": "惊讶!",
+      "mood": "瞪大异色瞳双感叹号、惊讶吃惊不敢信",
+      "tags": [
+        "惊讶",
+        "震惊",
+        "感叹号",
+        "吃惊",
+        "jingya"
+      ],
+      "sha256": "fc7457b6a32546c2e167ee72abe48ba3037cb06404be1a5ef6a90d0127300f27",
+      "sizeBytes": 41864
+    },
+    {
+      "id": "sh-toutoukan",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/toutoukan.webp",
+      "caption": "偷偷看~",
+      "mood": "躲紫猫爪门后探头、偷偷看暗中观察",
+      "tags": [
+        "偷偷看",
+        "暗中观察",
+        "窥屏",
+        "探头",
+        "toutoukan"
+      ],
+      "sha256": "7addc6f73d93e56e3cadfc979bb6a984ee3a11220f244b6ef76e8d0005d69ef2",
+      "sizeBytes": 33002
+    },
+    {
+      "id": "sh-chigua",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/chigua.webp",
+      "caption": "吃瓜~",
+      "mood": "捧大西瓜笑眯眯、快乐前排吃瓜看戏",
+      "tags": [
+        "吃瓜",
+        "西瓜",
+        "看戏",
+        "围观",
+        "chigua"
+      ],
+      "sha256": "069ed3aace40bd4b2b6431ed0013f762f938202916ffe404f577019cbd4b41bf",
+      "sizeBytes": 39660
+    },
+    {
+      "id": "sh-haokun",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/haokun.webp",
+      "caption": "好困……",
+      "mood": "抱着小神兽闭眼打盹、好困想睡觉",
+      "tags": [
+        "好困",
+        "困了",
+        "睡觉",
+        "打盹",
+        "haokun"
+      ],
+      "sha256": "4cca9c3f10dacfdd213c8ead69c24034d290bef521899ed05a2ed4e4a680ea3c",
+      "sizeBytes": 39044
+    },
+    {
+      "id": "sh-tietie",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/tietie.webp",
+      "caption": "贴贴",
+      "mood": "抱着毛绒尾巴冒爱心、亲昵贴贴撒娇",
+      "tags": [
+        "贴贴",
+        "撒娇",
+        "爱心",
+        "喜欢",
+        "tietie"
+      ],
+      "sha256": "11be4127ad46e6c58142d03fc4ca27e62c1957cdc86f37a8ad5b25843ce2f413",
+      "sizeBytes": 37446
+    },
+    {
+      "id": "sh-shoudao2",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/shoudao2.webp",
+      "caption": "收到!",
+      "mood": "眨眼敬礼拿清单打勾、元气收到任务完成",
+      "tags": [
+        "收到",
+        "敬礼",
+        "OK",
+        "完成",
+        "shoudao2"
+      ],
+      "sha256": "a7b9b16a0ce8169da30b2247b036eef100668f8e468ab614afb7af24e420e0a4",
+      "sizeBytes": 37648
+    },
+    {
+      "id": "sh-momo",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/momo.webp",
+      "caption": "摸摸~",
+      "mood": "抱着软萌团子宠物、温柔摸摸顺毛安慰",
+      "tags": [
+        "摸摸",
+        "顺毛",
+        "安慰",
+        "治愈",
+        "momo"
+      ],
+      "sha256": "47740e9908fca456898bf15f19a056289fa1ccc0d1c02fb51ff9dceaaef2f87a",
+      "sizeBytes": 41504
+    },
+    {
+      "id": "sh-dengwoyixia",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/dengwoyixia.webp",
+      "caption": "等我一下!",
+      "mood": "敲龙纹笔记本冒汗忙碌、等我一下马上好",
+      "tags": [
+        "等我一下",
+        "忙碌",
+        "敲电脑",
+        "稍等",
+        "dengwoyixia"
+      ],
+      "sha256": "37f34753576d97d7ccbd1da724a292dd59d2ff15827e512f2b801e91df9bdd77",
+      "sizeBytes": 40008
+    },
+    {
+      "id": "sh-wanan",
+      "pack": "starry-hanfu",
+      "file": "packs/starry-hanfu/wanan.webp",
+      "caption": "晚安~",
+      "mood": "盖紫金星空被安睡、温柔晚安好梦",
+      "tags": [
+        "晚安",
+        "睡觉",
+        "好梦",
+        "月亮",
+        "wanan"
+      ],
+      "sha256": "ef58a81ce0e149c5c81b936ad9add6be1a77b02276503c1f7421383b7200fd6e",
+      "sizeBytes": 39176
+    },
+    {
+      "id": "hm-roger",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/roger.webp",
+      "caption": "哈基米·收到啦",
+      "mood": "半眯眼抬手敬礼，表示收到请求、准备开工；收到啦",
+      "tags": [
+        "收到啦",
+        "哈基米",
+        "hajimi",
+        "roger",
+        "敬礼",
+        "接单",
+        "好的",
+        "ok",
+        "salute",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "2aa9ebb5ff9dad46925f3a2a2f5f062f1671b84bffc9ea08153476e71635145b",
+      "sizeBytes": 30602
+    },
+    {
+      "id": "hm-working",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/working.webp",
+      "caption": "哈基米·敲代码",
+      "mood": "板着脸敲紫色键盘，正在实现功能或赶工；敲代码",
+      "tags": [
+        "敲代码",
+        "哈基米",
+        "hajimi",
+        "working",
+        "写代码",
+        "键盘",
+        "工作",
+        "typing",
+        "coding",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "9f92c8259ea26da5a1887d2b42e7371deb32209bc4f9de1f490963d7c3ba3e15",
+      "sizeBytes": 30112
+    },
+    {
+      "id": "hm-queue",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/queue.webp",
+      "caption": "哈基米·排队中",
+      "mood": "托腮盯着沙漏，等资源、排队或加载；排队中",
+      "tags": [
+        "排队中",
+        "哈基米",
+        "hajimi",
+        "queue",
+        "等卡",
+        "等待",
+        "沙漏",
+        "waiting",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "b2604be7eecf05884a9e3958161a083ba4cf523d030fe8822fe6cff433f147a9",
+      "sizeBytes": 30174
+    },
+    {
+      "id": "hm-coffee",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/coffee.webp",
+      "caption": "哈基米·喝杯咖啡",
+      "mood": "捧着热饮闭眼小憩，工作间歇稍作休息；喝杯咖啡",
+      "tags": [
+        "喝杯咖啡",
+        "哈基米",
+        "hajimi",
+        "coffee",
+        "休息",
+        "摸鱼",
+        "咖啡",
+        "break",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "2e38a47ec087c123acb92ed56b39f68d4498eb3a0b989cedf31b5f43d11d94cf",
+      "sizeBytes": 29496
+    },
+    {
+      "id": "hm-note",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/note.webp",
+      "caption": "哈基米·记下来",
+      "mood": "拿着铅笔认真做笔记，记录要求或经验；记下来",
+      "tags": [
+        "记下来",
+        "哈基米",
+        "hajimi",
+        "note",
+        "记录",
+        "笔记",
+        "记住",
+        "pencil",
+        "notes",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "ae630e7699ee78892fb44e60484bc3a39fa634d906abb56df1c6c806c101d330",
+      "sizeBytes": 30416
+    },
+    {
+      "id": "hm-morning",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/morning.webp",
+      "caption": "哈基米·早安",
+      "mood": "伸懒腰打哈欠，和早起的人打招呼；早安",
+      "tags": [
+        "早安",
+        "哈基米",
+        "hajimi",
+        "morning",
+        "起床",
+        "早上好",
+        "太阳",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "5c7d8e5242f5f9afbb1a01cae59558b62f910b1b8edfbf3806c80eb04c7a57df",
+      "sizeBytes": 32070
+    },
+    {
+      "id": "hm-night",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/night.webp",
+      "caption": "哈基米·晚安",
+      "mood": "枕着枕头睡着，道晚安；晚安",
+      "tags": [
+        "晚安",
+        "哈基米",
+        "hajimi",
+        "night",
+        "睡觉",
+        "月亮",
+        "枕头",
+        "goodnight",
+        "sleep",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "25c6408e8cd32666c7b790a8a7303a70993b3350b16ab4bea8215f5c12d81f53",
+      "sizeBytes": 30466
+    },
+    {
+      "id": "hm-bye",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/bye.webp",
+      "caption": "哈基米·下班啦",
+      "mood": "笑着挥手，结束工作或告别；下班啦",
+      "tags": [
+        "下班啦",
+        "哈基米",
+        "hajimi",
+        "bye",
+        "再见",
+        "收工",
+        "拜拜",
+        "goodbye",
+        "wave",
+        "日常",
+        "办公",
+        "daily"
+      ],
+      "sha256": "4349b5d541b4db648f0abe6fcd165ae59d5f8f36f023d058b350a117ac185604",
+      "sizeBytes": 29750
+    },
+    {
+      "id": "hm-passed",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/passed.webp",
+      "caption": "哈基米·测试全过",
+      "mood": "举起绿色对勾，确认测试全部通过；测试全过",
+      "tags": [
+        "测试全过",
+        "哈基米",
+        "hajimi",
+        "passed",
+        "绿勾",
+        "通过",
+        "成功",
+        "tests",
+        "开心",
+        "进展",
+        "happy"
+      ],
+      "sha256": "fc44bba78af920ae9211d0fa3fd1368407d3e02d1e284a7b06075c7518f922b0",
+      "sizeBytes": 31532
+    },
+    {
+      "id": "hm-nice",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/nice.webp",
+      "caption": "哈基米·点赞",
+      "mood": "得意地竖起大拇指，表示赞同或夸奖；点赞",
+      "tags": [
+        "点赞",
+        "哈基米",
+        "hajimi",
+        "nice",
+        "赞",
+        "好棒",
+        "厉害",
+        "thumbs",
+        "up",
+        "开心",
+        "进展",
+        "成功",
+        "happy"
+      ],
+      "sha256": "914ad0ad3e61d47f9b995bd56c6a01bc107b674f3564096d775ce041065fbaac",
+      "sizeBytes": 29870
+    },
+    {
+      "id": "hm-gain",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/gain.webp",
+      "caption": "哈基米·涨了",
+      "mood": "亮出绿色上升曲线，指标确实变好了；涨了",
+      "tags": [
+        "涨了",
+        "哈基米",
+        "hajimi",
+        "gain",
+        "提升",
+        "上涨",
+        "进步",
+        "指标",
+        "improvement",
+        "开心",
+        "进展",
+        "成功",
+        "happy"
+      ],
+      "sha256": "e27a5730eefd02cea1a8d2b5989d8f5564c1836ec150e21a526e19d0f91f96e7",
+      "sizeBytes": 29714
+    },
+    {
+      "id": "hm-launch",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/launch.webp",
+      "caption": "哈基米·启动",
+      "mood": "抱着小火箭，任务正式启动；启动",
+      "tags": [
+        "启动",
+        "哈基米",
+        "hajimi",
+        "launch",
+        "起飞",
+        "发射",
+        "rocket",
+        "开心",
+        "进展",
+        "成功",
+        "happy"
+      ],
+      "sha256": "9c9b8038f94efbb9709fdc16290f785921e77bd745deae4e51e304ec2450b8aa",
+      "sizeBytes": 30628
+    },
+    {
+      "id": "hm-lightbulb",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/lightbulb.webp",
+      "caption": "哈基米·有灵感了",
+      "mood": "竖起指尖亮起灯泡，想到解决方案；有灵感了",
+      "tags": [
+        "有灵感了",
+        "哈基米",
+        "hajimi",
+        "lightbulb",
+        "灯泡",
+        "点子",
+        "主意",
+        "灵感",
+        "idea",
+        "eureka",
+        "开心",
+        "进展",
+        "成功",
+        "happy"
+      ],
+      "sha256": "c1aff2d33515081fd93dcbf34a2e450120188e01ca3a654f06fcab52b71b68ca",
+      "sizeBytes": 33324
+    },
+    {
+      "id": "hm-ship",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/ship.webp",
+      "caption": "哈基米·交付",
+      "mood": "捧出装好的纸箱，把成品交给对方；交付",
+      "tags": [
+        "交付",
+        "哈基米",
+        "hajimi",
+        "ship",
+        "打包",
+        "包裹",
+        "deliver",
+        "package",
+        "开心",
+        "进展",
+        "成功",
+        "happy"
+      ],
+      "sha256": "0015708f4e58530085c3546ed2dcbbc32301ed66ac7b866d2663028e08b054bb",
+      "sizeBytes": 29086
+    },
+    {
+      "id": "hm-party",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/party.webp",
+      "caption": "哈基米·庆祝",
+      "mood": "闭着眼拉响礼花，庆祝好消息；庆祝",
+      "tags": [
+        "庆祝",
+        "哈基米",
+        "hajimi",
+        "party",
+        "礼炮",
+        "撒花",
+        "celebrate",
+        "开心",
+        "进展",
+        "成功",
+        "happy"
+      ],
+      "sha256": "a4b4d1e714c68e7ed9b62a49fe8d3b81477e7689b7f67f49b0f8349349c74192",
+      "sizeBytes": 30338
+    },
+    {
+      "id": "hm-fix",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/fix.webp",
+      "caption": "哈基米·修好了",
+      "mood": "举起闪亮扳手，问题已经修复；修好了",
+      "tags": [
+        "修好了",
+        "哈基米",
+        "hajimi",
+        "fix",
+        "修复",
+        "扳手",
+        "修好",
+        "fixed",
+        "repair",
+        "开心",
+        "进展",
+        "成功",
+        "happy"
+      ],
+      "sha256": "ee330950d1480048e0ff704420016c7cea6c60e728a9b8910fbd48fba80f838b",
+      "sizeBytes": 32178
+    },
+    {
+      "id": "hm-inspect",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/inspect.webp",
+      "caption": "哈基米·查日志",
+      "mood": "用放大镜仔细观察，准备排查问题；查日志",
+      "tags": [
+        "查日志",
+        "哈基米",
+        "hajimi",
+        "inspect",
+        "排查",
+        "检查",
+        "日志",
+        "debug",
+        "思考",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "44b1fba85acd3e25ef9243cd7e37b85e3ac274a1d122be1e81f6097064256444",
+      "sizeBytes": 30772
+    },
+    {
+      "id": "hm-dizzy",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/dizzy.webp",
+      "caption": "哈基米·晕乎乎",
+      "mood": "双眼转成螺旋，感觉信息过载；晕乎乎",
+      "tags": [
+        "晕乎乎",
+        "哈基米",
+        "hajimi",
+        "dizzy",
+        "迷糊",
+        "迷惑",
+        "转圈",
+        "思考",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "0075b1d9c5430a560792d893259e0d0e544d68a57ade66114650ab6cbe955099",
+      "sizeBytes": 32686
+    },
+    {
+      "id": "hm-compare",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/compare.webp",
+      "caption": "哈基米·核对一下",
+      "mood": "左右手各举一份材料，核对差异；核对一下",
+      "tags": [
+        "核对一下",
+        "哈基米",
+        "hajimi",
+        "compare",
+        "核对",
+        "对比",
+        "验证",
+        "verify",
+        "思考",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "36fa43ba286c5907d66084550862ff9c7aa995b48c19f6a40e748ccebe273f5e",
+      "sizeBytes": 28326
+    },
+    {
+      "id": "hm-think",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/think.webp",
+      "caption": "哈基米·让我想想",
+      "mood": "歪头托腮，思考下一步；让我想想",
+      "tags": [
+        "让我想想",
+        "哈基米",
+        "hajimi",
+        "think",
+        "思考",
+        "问号",
+        "琢磨",
+        "ponder",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "a1db5fd81b808787044618cc0d75f33f94744c6b43232941d307bce12753c137",
+      "sizeBytes": 32344
+    },
+    {
+      "id": "hm-shock",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/shock.webp",
+      "caption": "哈基米·啊？",
+      "mood": "惊得双手捧脸，意料之外的发现；啊？",
+      "tags": [
+        "啊？",
+        "哈基米",
+        "hajimi",
+        "shock",
+        "惊讶",
+        "震惊",
+        "意外",
+        "wow",
+        "思考",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "a31bf0c064daf3a5682cddb168ec05c740c5015ab33149b636dced9b8b14923a",
+      "sizeBytes": 29232
+    },
+    {
+      "id": "hm-lost",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/lost.webp",
+      "caption": "哈基米·线索乱了",
+      "mood": "头顶一团乱线，思路暂时打结；线索乱了",
+      "tags": [
+        "线索乱了",
+        "哈基米",
+        "hajimi",
+        "lost",
+        "混乱",
+        "线团",
+        "理不清",
+        "tangled",
+        "思考",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "7ede5a394e3a39dccfc35e4db3599204780b06099fd637f3c05c1c5a98f8b9f6",
+      "sizeBytes": 32422
+    },
+    {
+      "id": "hm-sample",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/sample.webp",
+      "caption": "哈基米·抽个样",
+      "mood": "拿着试管观察，做抽样或小实验；抽个样",
+      "tags": [
+        "抽个样",
+        "哈基米",
+        "hajimi",
+        "sample",
+        "抽样",
+        "试验",
+        "试管",
+        "test",
+        "思考",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "651bd7957144468ce670a12e60c07ea36bba43645b7ff326da1733681dac6895",
+      "sizeBytes": 30166
+    },
+    {
+      "id": "hm-doubt",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/doubt.webp",
+      "caption": "哈基米·真的假的",
+      "mood": "抱起胳膊斜着眼，对结论半信半疑；真的假的",
+      "tags": [
+        "真的假的",
+        "哈基米",
+        "hajimi",
+        "doubt",
+        "质疑",
+        "怀疑",
+        "存疑",
+        "skeptical",
+        "思考",
+        "困惑",
+        "疑惑",
+        "confused"
+      ],
+      "sha256": "2e3db57a2c691a5484c546c8cedac12d783aa63d19961d8c545c3f89d1208122",
+      "sizeBytes": 29590
+    },
+    {
+      "id": "hm-bug",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/bug.webp",
+      "caption": "哈基米·又是它",
+      "mood": "无语地看着电脑上的小虫，旧问题再次出现；又是它",
+      "tags": [
+        "又是它",
+        "哈基米",
+        "hajimi",
+        "bug",
+        "复现",
+        "老毛病",
+        "错误",
+        "again",
+        "吐槽",
+        "生气",
+        "排错",
+        "angry"
+      ],
+      "sha256": "fa69d46e9abbba902b3137d5abac238d87bc6fb585042eae151bbe15ada3e2a6",
+      "sizeBytes": 30464
+    },
+    {
+      "id": "hm-stop",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/stop.webp",
+      "caption": "哈基米·先停一下",
+      "mood": "举起粉色猫爪，示意先暂停；先停一下",
+      "tags": [
+        "先停一下",
+        "哈基米",
+        "hajimi",
+        "stop",
+        "暂停",
+        "停止",
+        "等等",
+        "pause",
+        "吐槽",
+        "生气",
+        "排错",
+        "angry"
+      ],
+      "sha256": "333d56c572974090a286ab835a38eea44b560c783d826877378bde24e7c1d4cd",
+      "sizeBytes": 31124
+    },
+    {
+      "id": "hm-rerun",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/rerun.webp",
+      "caption": "哈基米·又要重训",
+      "mood": "按下循环按钮，任务又得重来；又要重训",
+      "tags": [
+        "又要重训",
+        "哈基米",
+        "hajimi",
+        "rerun",
+        "重来",
+        "重试",
+        "重跑",
+        "重训",
+        "retry",
+        "吐槽",
+        "生气",
+        "排错",
+        "angry"
+      ],
+      "sha256": "8a6cd09b03989944bc8b5c4e3717228ebe02b9823ce20ea4867f92b82010f8f5",
+      "sizeBytes": 30970
+    },
+    {
+      "id": "hm-squish",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/squish.webp",
+      "caption": "哈基米·抓虫",
+      "mood": "抡起玩具锤去敲小虫，着手修 bug；抓虫",
+      "tags": [
+        "抓虫",
+        "哈基米",
+        "hajimi",
+        "squish",
+        "调试",
+        "bug",
+        "hunt",
+        "吐槽",
+        "生气",
+        "排错",
+        "angry"
+      ],
+      "sha256": "1bfc9a4a15bb22297642ff48d5c474af720c73f7aea1ad927b05ee7ef6ee3e3f",
+      "sizeBytes": 32028
+    },
+    {
+      "id": "hm-oom",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/oom.webp",
+      "caption": "哈基米·显存爆了",
+      "mood": "看着冒烟的显卡大惊失色，显存不够用；显存爆了",
+      "tags": [
+        "显存爆了",
+        "哈基米",
+        "hajimi",
+        "oom",
+        "显卡",
+        "内存不足",
+        "爆显存",
+        "GPU",
+        "吐槽",
+        "生气",
+        "排错",
+        "angry"
+      ],
+      "sha256": "6d52c716c6627cc31fa561aa13bfb2deb660be728f4c0dfbd0b36a0312657230",
+      "sizeBytes": 33040
+    },
+    {
+      "id": "hm-nope",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/nope.webp",
+      "caption": "哈基米·打叉",
+      "mood": "双臂交叉，表示不同意或方案不可行；打叉",
+      "tags": [
+        "打叉",
+        "哈基米",
+        "hajimi",
+        "nope",
+        "不行",
+        "拒绝",
+        "叉号",
+        "no",
+        "吐槽",
+        "生气",
+        "排错",
+        "angry"
+      ],
+      "sha256": "ff1681ad3fe4c4478caf477df0ef9423c59559df6eaf2e43ffc6849ade97a7e5",
+      "sizeBytes": 32218
+    },
+    {
+      "id": "hm-fire",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/fire.webp",
+      "caption": "哈基米·猫猫喷火",
+      "mood": "气鼓鼓地喷出一口火，轻松吐槽小挫折；猫猫喷火",
+      "tags": [
+        "猫猫喷火",
+        "哈基米",
+        "hajimi",
+        "fire",
+        "生气",
+        "喷火",
+        "气炸",
+        "angry",
+        "吐槽",
+        "排错"
+      ],
+      "sha256": "7058c57477212ebe1821f132b232585e67b0c3322e9db27591f99ef91da81976",
+      "sizeBytes": 31248
+    },
+    {
+      "id": "hm-push",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/push.webp",
+      "caption": "哈基米·再冲一次",
+      "mood": "攥拳燃起斗志，准备再试一次；再冲一次",
+      "tags": [
+        "再冲一次",
+        "哈基米",
+        "hajimi",
+        "push",
+        "加油",
+        "冲",
+        "再试",
+        "fight",
+        "吐槽",
+        "生气",
+        "排错",
+        "angry"
+      ],
+      "sha256": "1752d5d5b513802d32300b5511abce25da81d00e8f18cea96c8895bb3ab69c37",
+      "sizeBytes": 30258
+    },
+    {
+      "id": "hm-oops",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/oops.webp",
+      "caption": "哈基米·我的锅",
+      "mood": "垂着耳朵眼泪汪汪，承认一个小失误；我的锅",
+      "tags": [
+        "我的锅",
+        "哈基米",
+        "hajimi",
+        "oops",
+        "道歉",
+        "失误",
+        "抱歉",
+        "sorry",
+        "低落",
+        "难过",
+        "崩溃",
+        "sad"
+      ],
+      "sha256": "d39741bb57ffe28f0c2312fb2693f2248a45841966ab30f91e000841dcbafd6d",
+      "sizeBytes": 33572
+    },
+    {
+      "id": "hm-spent",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/spent.webp",
+      "caption": "哈基米·累瘫",
+      "mood": "趴在桌上灵魂出窍，终于忙完了；累瘫",
+      "tags": [
+        "累瘫",
+        "哈基米",
+        "hajimi",
+        "spent",
+        "疲惫",
+        "累了",
+        "趴下",
+        "tired",
+        "exhausted",
+        "低落",
+        "难过",
+        "崩溃",
+        "sad"
+      ],
+      "sha256": "7852694ca4ad0683c6de4a83ab87cb9945652489cc6672e798768c37624b465a",
+      "sizeBytes": 31212
+    },
+    {
+      "id": "hm-diverged",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/diverged.webp",
+      "caption": "哈基米·实验跑飞",
+      "mood": "烧瓶冒出蘑菇云，实验意外跑飞；实验跑飞",
+      "tags": [
+        "实验跑飞",
+        "哈基米",
+        "hajimi",
+        "diverged",
+        "爆炸",
+        "发散",
+        "炸了",
+        "experiment",
+        "低落",
+        "难过",
+        "崩溃",
+        "sad"
+      ],
+      "sha256": "05c9aebf98a7a6c6c719e9015f5e005058cdb32b4598552617d4dbe7a7d6dff7",
+      "sizeBytes": 37462
+    },
+    {
+      "id": "hm-timeout",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/timeout.webp",
+      "caption": "哈基米·等到超时",
+      "mood": "顶着黑眼圈抱住闹钟，等待超时；等到超时",
+      "tags": [
+        "等到超时",
+        "哈基米",
+        "hajimi",
+        "timeout",
+        "超时",
+        "闹钟",
+        "等太久",
+        "clock",
+        "低落",
+        "难过",
+        "崩溃",
+        "sad"
+      ],
+      "sha256": "9959adc61bfb9eb0f69bff58010222636132fbca33da7774dfe67e256739d7d9",
+      "sizeBytes": 30936
+    },
+    {
+      "id": "hm-down",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/down.webp",
+      "caption": "哈基米·掉分了",
+      "mood": "抱着红色下行曲线哭泣，成绩或指标下降；掉分了",
+      "tags": [
+        "掉分了",
+        "哈基米",
+        "hajimi",
+        "down",
+        "下滑",
+        "下降",
+        "掉点",
+        "drop",
+        "regression",
+        "低落",
+        "难过",
+        "崩溃",
+        "sad"
+      ],
+      "sha256": "028a3f7bea6d39818f636b308a3470fab6ec5f5c3f52965ac22c22b9c2643186",
+      "sizeBytes": 26806
+    },
+    {
+      "id": "hm-disconnect",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/disconnect.webp",
+      "caption": "哈基米·断线了",
+      "mood": "手里的插头断开，连接突然中断；断线了",
+      "tags": [
+        "断线了",
+        "哈基米",
+        "hajimi",
+        "disconnect",
+        "网络",
+        "断开",
+        "断线",
+        "disconnected",
+        "offline",
+        "低落",
+        "难过",
+        "崩溃",
+        "sad"
+      ],
+      "sha256": "318768481a6d63fd40bb1a1b9652f68cef4c1a867ebf7031b8c044ff6dfd3cd2",
+      "sizeBytes": 30548
+    },
+    {
+      "id": "hm-empty",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/empty.webp",
+      "caption": "哈基米·啥也没有",
+      "mood": "倒过来抖抖空口袋，搜索一无所获；啥也没有",
+      "tags": [
+        "啥也没有",
+        "哈基米",
+        "hajimi",
+        "empty",
+        "空空",
+        "零结果",
+        "没找到",
+        "nothing",
+        "低落",
+        "难过",
+        "崩溃",
+        "sad"
+      ],
+      "sha256": "ad60d7855557f867ee96a49e15e15688d9e66935d428b46d53a5ef8ae40319ab",
+      "sizeBytes": 28622
+    },
+    {
+      "id": "hm-rain",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/rain.webp",
+      "caption": "哈基米·小失落",
+      "mood": "乌云在头顶下雨，轻微失落；小失落",
+      "tags": [
+        "小失落",
+        "哈基米",
+        "hajimi",
+        "rain",
+        "下雨",
+        "难过",
+        "失落",
+        "sad",
+        "低落",
+        "崩溃"
+      ],
+      "sha256": "5ac7f26862ab12bbf1505ac3682dfb160aa9a1270eb659be0e970fb8eff9f983",
+      "sizeBytes": 29440
+    },
+    {
+      "id": "hm-love",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/love.webp",
+      "caption": "哈基米·比心",
+      "mood": "闭眼抱着粉色爱心，表达喜欢；比心",
+      "tags": [
+        "比心",
+        "哈基米",
+        "hajimi",
+        "love",
+        "爱心",
+        "喜欢",
+        "heart",
+        "互动",
+        "害羞",
+        "暖心",
+        "shy"
+      ],
+      "sha256": "fdae1ad05816202e2060a4d0e4d91ff2275e539eafedf8b0c4c53c84e65b77f1",
+      "sizeBytes": 31108
+    },
+    {
+      "id": "hm-hide",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/hide.webp",
+      "caption": "哈基米·探头",
+      "mood": "从墙后探出头，悄悄打个招呼；探头",
+      "tags": [
+        "探头",
+        "哈基米",
+        "hajimi",
+        "hide",
+        "偷看",
+        "躲",
+        "peek",
+        "互动",
+        "害羞",
+        "暖心",
+        "shy"
+      ],
+      "sha256": "cf7fe72dfd581939dcdb52f8d82fdf3bdf6f30d08c4aa44859f4ff9f6d1e08be",
+      "sizeBytes": 25336
+    },
+    {
+      "id": "hm-wish",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/wish.webp",
+      "caption": "哈基米·许个愿",
+      "mood": "双手合十对着流星许愿；许个愿",
+      "tags": [
+        "许个愿",
+        "哈基米",
+        "hajimi",
+        "wish",
+        "希望",
+        "许愿",
+        "祈祷",
+        "hope",
+        "互动",
+        "害羞",
+        "暖心",
+        "shy"
+      ],
+      "sha256": "7012984edfef1caf20104d371a308e2378ccbb586ccc36cb9e2ec217fcdd273a",
+      "sizeBytes": 33184
+    },
+    {
+      "id": "hm-flowers",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/flowers.webp",
+      "caption": "哈基米·送花",
+      "mood": "双手递上一束花，表达感谢；送花",
+      "tags": [
+        "送花",
+        "哈基米",
+        "hajimi",
+        "flowers",
+        "谢谢",
+        "感谢",
+        "鲜花",
+        "thanks",
+        "互动",
+        "害羞",
+        "暖心",
+        "shy"
+      ],
+      "sha256": "141c832188d9539785dd589126fbbff5d47ba79765c5f2db3ff097f9fad04923",
+      "sizeBytes": 30432
+    },
+    {
+      "id": "hm-blush",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/blush.webp",
+      "caption": "哈基米·害羞",
+      "mood": "捂着通红的脸，被夸得不好意思；害羞",
+      "tags": [
+        "害羞",
+        "哈基米",
+        "hajimi",
+        "blush",
+        "脸红",
+        "被夸",
+        "shy",
+        "互动",
+        "暖心"
+      ],
+      "sha256": "b406e586fd6f01e3f79a768fcdb15b8fcd631849c712b28a98deda0a1e8f758d",
+      "sizeBytes": 29206
+    },
+    {
+      "id": "hm-hug",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/hug.webp",
+      "caption": "哈基米·抱抱",
+      "mood": "笑着张开双臂，给对方一个拥抱；抱抱",
+      "tags": [
+        "抱抱",
+        "哈基米",
+        "hajimi",
+        "hug",
+        "安慰",
+        "拥抱",
+        "comfort",
+        "互动",
+        "害羞",
+        "暖心",
+        "shy"
+      ],
+      "sha256": "9276d004bd5710b690f842b6c08c571a7b79fca8bb84f2b806a32145d75d49dd",
+      "sizeBytes": 31278
+    },
+    {
+      "id": "hm-snack",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/snack.webp",
+      "caption": "哈基米·递饼干",
+      "mood": "递出一块巧克力饼干，分享小零食；递饼干",
+      "tags": [
+        "递饼干",
+        "哈基米",
+        "hajimi",
+        "snack",
+        "投喂",
+        "零食",
+        "饼干",
+        "cookie",
+        "互动",
+        "害羞",
+        "暖心",
+        "shy"
+      ],
+      "sha256": "b0ea4a04f2c691292a730d2e4b9563976dd798f993fa571fb26416dc95495693",
+      "sizeBytes": 31154
+    },
+    {
+      "id": "hm-awkward",
+      "pack": "hajimi-meme",
+      "file": "packs/hajimi-meme/awkward.webp",
+      "caption": "哈基米·小尴尬",
+      "mood": "冒着冷汗挠头笑，化解轻微尴尬；小尴尬",
+      "tags": [
+        "小尴尬",
+        "哈基米",
+        "hajimi",
+        "awkward",
+        "流汗",
+        "尴尬",
+        "挠头",
+        "sweat",
+        "互动",
+        "害羞",
+        "暖心",
+        "shy"
+      ],
+      "sha256": "4c5d0a507673dd442c371cc0a9c75f2bf0a8c160b091ae4a0754327f1fedc2b7",
+      "sizeBytes": 29982
+    }
+  ]
+}
