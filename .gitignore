@@ -1,0 +1,6 @@
+*.tmp
+*.corrupt.*
+.DS_Store
+Thumbs.db
+desktop.ini
+.originals-backup/
