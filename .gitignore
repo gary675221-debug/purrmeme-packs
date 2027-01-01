@@ -1,4 +1,6 @@
 *.tmp
+*.tmp.webp
+.*.webp.tmp
 *.corrupt.*
 .DS_Store
 Thumbs.db
