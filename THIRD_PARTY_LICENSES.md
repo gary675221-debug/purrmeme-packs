@@ -6,10 +6,10 @@
 
 | 套系 ID | 数量 | 版权归属 / 来源 | 许可证 | 改编与处理说明 |
 | :--- | ---: | :--- | :--- | :--- |
-| `starry-catgirl` | 9 | `gary675221-debug`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 轻量化 WebP |
-| `starry-daily` | 27 | `gary675221-debug`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 透明底 WebP |
-| `starry-work` | 12 | `gary675221-debug`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 透明底 WebP |
-| `starry-hanfu` | 24 | `gary675221-debug`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 透明底 WebP |
+| `starry-catgirl` | 9 | `slatewind`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 轻量化 WebP |
+| `starry-daily` | 27 | `slatewind`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 透明底 WebP |
+| `starry-work` | 12 | `slatewind`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 透明底 WebP |
+| `starry-hanfu` | 24 | `slatewind`（作者原创 / AI 辅助创作） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 400px 透明底 WebP |
 | `gemini-chibi` | 25 | `gemini-chibi`（作者 `sch246`，角色设定参考 `ZipZipPipe`） | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 已统一缩放并转码为 ≤400px WebP 格式，并补充中文情绪标签与 SHA-256 清单元数据 |
 | `hajimi-meme` | 48 | [Oberitx/hajimi-meme](https://github.com/Oberitx/hajimi-meme)（Copyright (c) 2026 Oberitx） | **MIT License** | 已整理为 320px 透明底 WebP 并补充清单索引元数据 |
 
@@ -22,7 +22,7 @@
   - `packs/starry-daily/`（27 张）
   - `packs/starry-work/`（12 张）
   - `packs/starry-hanfu/`（24 张）
-- **作者 / 创作方式**：`gary675221-debug`（作者原创 / AI 辅助创作）
+- **作者 / 创作方式**：`slatewind`（作者原创 / AI 辅助创作）
 - **许可证**：Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (`CC-BY-NC-SA-4.0`)
 - **许可全文链接**：https://creativecommons.org/licenses/by-nc-sa/4.0/
 

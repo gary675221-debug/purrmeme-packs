@@ -2,7 +2,7 @@
 
 **English** | [简体中文](./README.zh-CN.md)
 
-> 🐱 **Static multi-pack lightweight sticker repository (6 packs / 145 WebP stickers)**—official companion asset pack for the Antigravity Desktop plugin 👉 **[PurrMeme](https://github.com/gary675221-debug/purrmeme)**, and also usable as a standalone **Schema v2** JSON sticker catalog for any compatible tool.
+> 🐱 **Static multi-pack lightweight sticker repository (6 packs / 145 WebP stickers)**—official companion asset pack for the Antigravity Desktop plugin 👉 **[PurrMeme](https://github.com/slatewind/purrmeme)**, and also usable as a standalone **Schema v2** JSON sticker catalog for any compatible tool.
 
 All stickers are pre-optimized to 400px / 320px WebP (preserving transparency). The root `manifest.json` provides captions, hidden mood labels, search tags, exact byte sizes, and SHA-256 hashes for **zero-vision semantic selection** across Windows, macOS, and Linux.
 
@@ -34,10 +34,10 @@ purrmeme-packs/
 
 | Pack ID | Display Name | Count | Format | Source / Attribution | License |
 | :--- | :--- | ---: | :--- | :--- | :--- |
-| `starry-catgirl` | 星空猫娘 | 9 | 400px WebP | `gary675221-debug` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
-| `starry-daily` | 星空猫娘·日常 | 27 | 400px WebP | `gary675221-debug` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
-| `starry-work` | 星空猫娘·摸鱼职场 | 12 | 400px WebP | `gary675221-debug` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
-| `starry-hanfu` | 星空猫娘·古风汉服 | 24 | 400px WebP | `gary675221-debug` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
+| `starry-catgirl` | 星空猫娘 | 9 | 400px WebP | `slatewind` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
+| `starry-daily` | 星空猫娘·日常 | 27 | 400px WebP | `slatewind` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
+| `starry-work` | 星空猫娘·摸鱼职场 | 12 | 400px WebP | `slatewind` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
+| `starry-hanfu` | 星空猫娘·古风汉服 | 24 | 400px WebP | `slatewind` (Original / AI-assisted) | `CC-BY-NC-SA-4.0` |
 | `gemini-chibi` | 双子星娘·Q版 | 25 | 400px WebP | `gemini-chibi` (`sch246` / `ZipZipPipe`) | `CC-BY-NC-SA-4.0` |
 | `hajimi-meme` | 哈基米·贴纸 | 48 | 320px WebP | [Oberitx/hajimi-meme](https://github.com/Oberitx/hajimi-meme) | `MIT` |
 
@@ -49,10 +49,10 @@ purrmeme-packs/
 
 ```bash
 # 1. Clone this sticker repository
-git clone https://github.com/gary675221-debug/purrmeme-packs.git ~/purrmeme-packs
+git clone https://github.com/slatewind/purrmeme-packs.git ~/purrmeme-packs
 
 # 2. Build & install PurrMeme bound to this pack directory
-git clone https://github.com/gary675221-debug/purrmeme.git ~/purrmeme
+git clone https://github.com/slatewind/purrmeme.git ~/purrmeme
 cd ~/purrmeme && npm install && npm run build
 node scripts/install.mjs --repo ~/purrmeme-packs
 ```
@@ -61,10 +61,10 @@ node scripts/install.mjs --repo ~/purrmeme-packs
 
 ```powershell
 # 1. Clone this sticker repository
-git clone https://github.com/gary675221-debug/purrmeme-packs.git "$HOME\purrmeme-packs"
+git clone https://github.com/slatewind/purrmeme-packs.git "$HOME\purrmeme-packs"
 
 # 2. Build & install PurrMeme bound to this pack directory
-git clone https://github.com/gary675221-debug/purrmeme.git "$HOME\purrmeme"
+git clone https://github.com/slatewind/purrmeme.git "$HOME\purrmeme"
 cd "$HOME\purrmeme"; npm install; npm run build
 node scripts/install.mjs --repo "$HOME\purrmeme-packs"
 ```

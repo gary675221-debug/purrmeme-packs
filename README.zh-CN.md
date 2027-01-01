@@ -2,7 +2,7 @@
 
 [English](./README.md) | **简体中文**
 
-> 🐱 **本仓库为纯静态多套系轻量化表情包图库（6 套系 / 共 145 张 WebP）**，官方配套 Antigravity 桌面端表情包插件 👉 **[PurrMeme](https://github.com/gary675221-debug/purrmeme)**，也可作为通用 **Schema v2** 图库直接接入任何支持 JSON 清单的工具。
+> 🐱 **本仓库为纯静态多套系轻量化表情包图库（6 套系 / 共 145 张 WebP）**，官方配套 Antigravity 桌面端表情包插件 👉 **[PurrMeme](https://github.com/slatewind/purrmeme)**，也可作为通用 **Schema v2** 图库直接接入任何支持 JSON 清单的工具。
 
 全库图片已完成 400px / 320px 轻量化 WebP 压缩（保留透明通道），根目录通过 `manifest.json` 统一提供配文、隐藏情绪标签、检索关键词、字节大小与 SHA-256 校验值，支持模型**零读图语义选图**与跨平台即插即用。
 
@@ -34,10 +34,10 @@ purrmeme-packs/
 
 | 套系 ID | 名称 | 数量 | 格式 | 来源 / 归属 | 许可证 |
 | :--- | :--- | ---: | :--- | :--- | :--- |
-| `starry-catgirl` | 星空猫娘 | 9 | 400px WebP | `gary675221-debug`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
-| `starry-daily` | 星空猫娘·日常 | 27 | 400px WebP | `gary675221-debug`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
-| `starry-work` | 星空猫娘·摸鱼职场 | 12 | 400px WebP | `gary675221-debug`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
-| `starry-hanfu` | 星空猫娘·古风汉服 | 24 | 400px WebP | `gary675221-debug`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
+| `starry-catgirl` | 星空猫娘 | 9 | 400px WebP | `slatewind`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
+| `starry-daily` | 星空猫娘·日常 | 27 | 400px WebP | `slatewind`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
+| `starry-work` | 星空猫娘·摸鱼职场 | 12 | 400px WebP | `slatewind`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
+| `starry-hanfu` | 星空猫娘·古风汉服 | 24 | 400px WebP | `slatewind`（原创 / AI 辅助） | `CC-BY-NC-SA-4.0` |
 | `gemini-chibi` | 双子星娘·Q版 | 25 | 400px WebP | `gemini-chibi`（`sch246` / `ZipZipPipe`） | `CC-BY-NC-SA-4.0` |
 | `hajimi-meme` | 哈基米·贴纸 | 48 | 320px WebP | [Oberitx/hajimi-meme](https://github.com/Oberitx/hajimi-meme) | `MIT` |
 
@@ -49,10 +49,10 @@ purrmeme-packs/
 
 ```bash
 # 1. 克隆本图库到本地
-git clone https://github.com/gary675221-debug/purrmeme-packs.git ~/purrmeme-packs
+git clone https://github.com/slatewind/purrmeme-packs.git ~/purrmeme-packs
 
 # 2. 构建并安装 PurrMeme 插件，同时绑定本图库路径
-git clone https://github.com/gary675221-debug/purrmeme.git ~/purrmeme
+git clone https://github.com/slatewind/purrmeme.git ~/purrmeme
 cd ~/purrmeme && npm install && npm run build
 node scripts/install.mjs --repo ~/purrmeme-packs
 ```
@@ -61,15 +61,15 @@ node scripts/install.mjs --repo ~/purrmeme-packs
 
 ```powershell
 # 1. 克隆本图库到本地
-git clone https://github.com/gary675221-debug/purrmeme-packs.git "$HOME\purrmeme-packs"
+git clone https://github.com/slatewind/purrmeme-packs.git "$HOME\purrmeme-packs"
 
 # 2. 构建并安装 PurrMeme 插件，同时绑定本图库路径
-git clone https://github.com/gary675221-debug/purrmeme.git "$HOME\purrmeme"
+git clone https://github.com/slatewind/purrmeme.git "$HOME\purrmeme"
 cd "$HOME\purrmeme"; npm install; npm run build
 node scripts/install.mjs --repo "$HOME\purrmeme-packs"
 ```
 
-> 💡 **免命令行绑定**：如果你已经装好 **[PurrMeme](https://github.com/gary675221-debug/purrmeme)**（或直接下载了预构建 Release 包），只需在 Antigravity 桌面端打开右侧 PurrMeme 面板，进入 **「设置」**，粘贴本地 `purrmeme-packs` 文件夹绝对路径并保存即可立即生效。
+> 💡 **免命令行绑定**：如果你已经装好 **[PurrMeme](https://github.com/slatewind/purrmeme)**（或直接下载了预构建 Release 包），只需在 Antigravity 桌面端打开右侧 PurrMeme 面板，进入 **「设置」**，粘贴本地 `purrmeme-packs` 文件夹绝对路径并保存即可立即生效。
 
 ---
 
